@@ -1,0 +1,7 @@
+# 这些都是部署时在服务器上生成/下载的，永远不要提交进仓库
+xray
+config.json
+secrets.env
+link.txt
+*.zip
+*.dgst
